@@ -1,0 +1,7 @@
+pandas
+pymongo
+python-dotenv
+pydantic
+streamlit
+pytest
+mypy

@@ -1,0 +1,27 @@
+[project]
+name = "bigdataproject"
+version = "0.1.0"
+description = "MongoDB Big Data Pipeline Project"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "pymongo",
+    "python-dotenv",
+    "pydantic",
+    "streamlit",
+    "pytest",
+    "mypy"
+]
+
+[project.scripts]
+bigdata-pipeline = "app.main:main"
+bigdata-performance = "app.performance.query_performance:main"
+bigdata-reliability-demo = "app.reliability.demo_failure:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["app/tests"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true

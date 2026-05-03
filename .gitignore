@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.deps/
+.pytest_cache/
+.mypy_cache/
+data/dataco_expanded.csv
+logs/*.log
